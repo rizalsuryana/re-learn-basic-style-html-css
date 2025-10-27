@@ -1,0 +1,29 @@
+/* Global selector */
+/* biasanya digunakan untuk styling font, dll */
+
+/* ! step penting pertama kali yang harus dilakukan */
+* {
+  padding: 0%;
+  margin: 0;
+}
+
+header {
+  background-color: #ff788f;
+}
+
+nav {
+  background-color: #45e0a8;
+  color: blue;
+}
+
+main {
+  background-color: #c9edff;
+}
+
+footer {
+  background: #b880ff;
+}
+
+.text-color {
+  color: white;
+}

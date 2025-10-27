@@ -5,6 +5,7 @@
 * {
   padding: 0%;
   margin: 0;
+  box-sizing: border-box;
 }
 
 header {
@@ -25,5 +26,67 @@ footer {
 }
 
 .text-color {
+  color: white;
+}
+
+.container {
+  display: flex;
+  background: #000;
+  height: 200px;
+  width: 1000px;
+  flex-wrap: wrap;
+
+  /*  kesamping = row atau bawah = column */
+  flex-direction: row;
+
+  /* kiri tengah kanan */
+  justify-content: start;
+
+  /* atas tengah bawah */
+  align-items: center;
+}
+
+.box {
+  background: white;
+  width: 100px;
+  border: 1px solid blue;
+  /* margin: 20px; */
+}
+
+.nav-continer {
+  width: 100vw;
+  background: blue;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-logo {
+  width: 25vw;
+  background: gray;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.nav-image {
+  max-width: 5rem;
+  max-height: 5rem;
+}
+
+.nav-link ul {
+  display: flex;
+  width: 60vw;
+  justify-content: space-between;
+  background-color: black;
+  padding: 0 20px 0 20px;
+}
+
+li {
+  list-style-type: none;
+}
+
+a {
+  text-decoration: none;
   color: white;
 }
